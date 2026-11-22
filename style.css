@@ -1,0 +1,122 @@
+* {
+ box-sizing: border-box;
+}
+body {
+ font-family: Arial, sans-serif;
+ background-color: #f1f8e9;
+ margin: 0;
+}
+
+.topbar {
+ position: sticky;
+ top: 0;
+ background-color: #222;
+ color: white;
+ padding: 14px 20px;
+ font-size: 18px;
+ font-weight: bold;
+ z-index: 10;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+.container {
+ max-width: 450px;
+ margin: 30px auto;
+ background-color: #ffffff;
+ padding: 25px;
+ border-radius: 8px;
+ box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.container.wide {
+ max-width: 800px;
+}
+h2 {
+ text-align: center;
+ margin-top: 0;
+ color: #2e7d32;
+}
+.form-group {
+ margin-bottom: 15px;
+}
+label {
+ display: block;
+ font-weight: bold;
+ margin-bottom: 5px;
+}
+.options label {
+ display: inline-block;
+ font-weight: normal;
+ margin-right: 12px;
+}
+input[type="text"],
+input[type="password"],
+select {
+ width: 100%;
+ padding: 8px;
+ border: 2px solid #ccc;
+ border-radius: 4px;
+ font-size: 14px;
+}
+input:focus,
+select:focus {
+ outline: 3px solid orange;
+}
+.error {
+ display: block;
+ color: red;
+ font-size: 13px;
+ margin-top: 4px;
+}
+.errorBorder {
+ border-color: red !important;
+}
+.successBorder {
+ border-color: green !important;
+}
+button {
+ width: 100%;
+ padding: 10px;
+ background-color: #2e7d32;
+ color: white;
+ border: none;
+ border-radius: 4px;
+ font-size: 16px;
+ cursor: pointer;
+ transition: background-color 0.3s;
+}
+button:hover {
+ background-color: #1b5e20;
+}
+.topbar .logout {
+ width: auto;
+ padding: 6px 14px;
+ background-color: #c62828;
+ font-size: 14px;
+}
+.result {
+ text-align: center;
+ color: green;
+ font-weight: bold;
+}
+.link-text {
+ text-align: center;
+ font-size: 14px;
+}
+table {
+ width: 100%;
+ border-collapse: collapse;
+ font-size: 14px;
+}
+th, td {
+ border: 1px solid #ddd;
+ padding: 8px;
+ text-align: left;
+}
+th {
+ background-color: #2e7d32;
+ color: white;
+}
+.hidden {
+ display: none !important;
+}
